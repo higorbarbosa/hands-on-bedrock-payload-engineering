@@ -1,3 +1,7 @@
 __pycache__/
 .rest-id
 worker.zip
+/trust.json
+/operator.json
+/worker.json
+reply.json
