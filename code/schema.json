@@ -1,0 +1,13 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "ReturnRequest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["message", "mode", "history", "maxTokens"],
+  "properties": {
+    "message": {"type": "string", "minLength": 1, "maxLength": 300},
+    "mode": {"type": "string", "enum": ["native", "converse"]},
+    "history": {"type": "string", "enum": ["none", "full", "window", "summary"]},
+    "maxTokens": {"type": "integer", "minimum": 16, "maximum": 128}
+  }
+}

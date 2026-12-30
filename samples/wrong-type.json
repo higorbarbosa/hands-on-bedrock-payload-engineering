@@ -1,0 +1,6 @@
+{
+  "message": "How long do I have to return it?",
+  "mode": "converse",
+  "history": "full",
+  "maxTokens": "64"
+}
